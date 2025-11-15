@@ -1,0 +1,85 @@
+.socket-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1rem;
+}
+
+.socket-card {
+  background: #1e293b;
+  border: 2px solid #334155;
+  border-radius: 12px;
+  padding: 1.2rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.socket-card:hover {
+  border-color: #3b82f6;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+}
+
+.socket-card.selected {
+  border-color: #3b82f6;
+  background: #2d3b50;
+}
+
+.socket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid #334155;
+}
+
+.socket-header h3 {
+  font-size: 1.1rem;
+  color: #cbd5e1;
+}
+
+.status-badge {
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: white;
+  white-space: nowrap;
+}
+
+.socket-details {
+  margin-bottom: 1rem;
+}
+
+.socket-details p {
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+  color: #94a3b8;
+}
+
+.socket-details strong {
+  color: #cbd5e1;
+}
+
+.auto-start-badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  background: rgba(59, 130, 246, 0.2);
+  border: 1px solid #3b82f6;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  color: #93c5fd;
+  margin-top: 0.5rem;
+}
+
+.socket-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.socket-actions .btn {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+}
